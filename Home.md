@@ -2,6 +2,8 @@ Welcome to the HIVSeqinR wiki!
 
 HIVSeqinR is an R-based pipeline that processes HIV near-full-genome sequences and classifies genomes into "intact" or into various "defective" categories.  For each sequence input, this pipeline will label it with a single verdict.  There are 31 possible verdicts highlighted in yellow in the documentation (including “Intact,” “PrematureStop,” “Hypermut” etc).  When a verdict contains the word “Check,” it is a flag to alert users that there is an abnormality.  In these cases, I suggest users manually validate that the pipeline’s verdict is correct.  The final MyVerdict for each sequence input can be found in the last column in output file "Output_MyBigSummary_DF_FINAL.csv." 
 
+It also translates all coding regions into amino acids where appropriate.  It has minimal dependency (local NCBI blastn, R library(Biostrings), and R library(muscle).  It has been optimized for RAM efficiency.  Run time per intact-sequence on a 2017 Macbook Pro i7 16GB is approximately 30 seconds. 
+
 To run the script: 
 
 First, open R_HIVSeqinR_Combined_ver04.R in R studio.  As long as this following section is user-verified to be ready, press CTRL-A, then CTRL-R to run all lines in the R script.
