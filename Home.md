@@ -1,3 +1,17 @@
+PLEASE READ BEFORE USE:
+
+Dear users,
+
+1. This script is meant for analyzing linear HIV genomes WITH FLANKING PRIMER binding sites at 5' and 3' ends.  This script is made specifically for the analysis of post de novo derived consensus sequences that came from the MGH DNA core de novo assembly pipeline Ultracycler v1.0 (H Wang & B Seed to be published).    
+
+2. This pipeline will NOT take plasmid sequences that contain HIV genomes.  For this and other customized needs, please feel free to contact me at guinevere.q.lee@gmail.com.
+
+Best,
+Guin
+
+###########################################
+
+
 Welcome to the HIVSeqinR wiki!
 
 HIVSeqinR is an R-based pipeline that processes HIV near-full-genome sequences and classifies genomes into "intact" or into various "defective" categories.  For each sequence input, this pipeline will label it with a single verdict.  There are 31 possible verdicts highlighted in yellow in the documentation (including “Intact,” “PrematureStop,” “Hypermut” etc).  When a verdict contains the word “Check,” it is a flag to alert users that there is an abnormality.  In these cases, I suggest users manually validate that the pipeline’s verdict is correct.  The final MyVerdict for each sequence input can be found in the last column in output file "Output_MyBigSummary_DF_FINAL.csv." 
