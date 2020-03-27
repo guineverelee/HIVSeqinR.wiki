@@ -6,6 +6,8 @@ Dear users,
 
 2. This pipeline will NOT take plasmid sequences that contain HIV genomes.  For this and other customized needs, please feel free to contact me at guinevere.q.lee@gmail.com.
 
+3. Please ensure each of your FASTA sequence names are unique.  Please ensure the only special characters in your FASTA sequence names is "_". HIVSeqinR will not take any sequence names with other special characters.
+
 Best,
 Guin
 
